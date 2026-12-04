@@ -5,7 +5,11 @@ import AnalyticsPage from './pages/admin/AnalyticsPage';
 import DealersDirectoryPage from './pages/admin/DealersDirectoryPage';
 import DealersDashboard from './pages/dealers/DealersDashboard';
 import SalesDashboard from './pages/sales/SalesDashboard';
+export const dynamic = 'force-dynamic'; // <-- Put this on line 1
 
+export default function Home() {
+  // leave the rest of your existing code as-is
+}
 function App() {
   return (
     <Routes>
